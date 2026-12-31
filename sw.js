@@ -1,7 +1,7 @@
 // Primero la red, y la copia guardada si no hay conexión: así las mejoras llegan sin vaciar la caché.
-const CACHE = 'shadowstrike-v4';
-const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './fonts/archivo.woff2',
-  './js/config.js', './js/store.js', './js/api.js', './js/stats.js', './js/charts.js', './js/demo.js'];
+const CACHE = 'shadowstrike-v4-1';
+const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './archivo.woff2',
+  './config.js', './store.js', './api.js', './stats.js', './charts.js', './demo.js'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 // GitHub Pages comparte dominio entre proyectos: solo se borran las cachés de esta app.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => /^(shadowstrike|ljj|league-jungle)/.test(x) && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));

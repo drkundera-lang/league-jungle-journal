@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,6 +30,6 @@
 <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
 <div id="tip" class="tip" hidden></div>
 <div id="toast" class="toast" role="status"></div>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js" onerror="document.getElementById('main').textContent='Falta un archivo de la app en el repositorio. Revisa que estén todos los .js.'"></script>
 </body>
 </html>

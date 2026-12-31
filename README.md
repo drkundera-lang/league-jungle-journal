@@ -5,7 +5,7 @@ App web para analizar partidas clasificatorias de League of Legends y llevar un 
 ## Publicar esta versión
 
 1. Desde la V3, abre Data Vault y elige **Exportar JSON**. Es tu respaldo por si algo falla.
-2. En el repositorio, elige **Add file > Upload files** y arrastra todo el contenido de esta carpeta, incluidas las carpetas `js` y `fonts`.
+2. En el repositorio, elige **Add file > Upload files** y arrastra todo el contenido de esta carpeta. Todos los archivos van sueltos en la raíz.
 3. Borra `README.txt`, que describía la V2.
 4. Espera a que GitHub Pages publique y recarga la app dos o tres veces: al principio todavía puede mostrar la V3 guardada.
 
@@ -19,11 +19,11 @@ Agrega `?demo` a la dirección. Nada de lo que hagas ahí se guarda.
 
 | Archivo | Qué contiene |
 |---|---|
-| `js/config.js` | Jugador, dirección del Worker, tipos de error y umbrales |
-| `js/store.js` | Guardado, importación, exportación y combinación de notas |
-| `js/api.js` | Consultas al Worker |
-| `js/stats.js` | Cálculos: sesiones, hábitos, metas |
-| `js/charts.js` | Gráficas |
+| `config.js` | Jugador, dirección del Worker, tipos de error y umbrales |
+| `store.js` | Guardado, importación, exportación y combinación de notas |
+| `api.js` | Consultas al Worker |
+| `stats.js` | Cálculos: sesiones, hábitos, metas |
+| `charts.js` | Gráficas |
 | `app.js` | Pantallas y acciones |
 | `sw.js` | Uso sin conexión. Si agregas archivos, inclúyelos en `FILES` |
 
@@ -36,4 +36,4 @@ Agrega `?demo` a la dirección. Nada de lo que hagas ahí se guarda.
 
 Los módulos no cargan con doble clic en `index.html`. Desde esta carpeta ejecuta `python3 -m http.server` y abre `http://localhost:8000/?demo`.
 
-Tipografía: Archivo, licencia SIL OFL (`fonts/LICENSE-archivo.txt`). Este proyecto no está avalado por Riot Games.
+Tipografía: Archivo, licencia SIL OFL (`LICENSE-archivo.txt`). Este proyecto no está avalado por Riot Games.

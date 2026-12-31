@@ -1,5 +1,5 @@
 /* Victoria es el azul del buff azul; derrota, el rojo del buff rojo. El dorado es solo para acciones. */
-@font-face { font-family: Archivo; src: url(fonts/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: Archivo; src: url(archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 :root { --ground: #17231f; --raise: #1f2e29; --line: #35483f; --ink: #e9efe5; --soft: #a9baaf; --win: #4f9fe0; --loss: #e0623f; --act: #e6bd5c; --on-act: #221a06; --good: #8cc4f2; --bad: #f59a7e; --field: #121c18; color-scheme: dark; }
 [data-theme=light] { --ground: #f3f6f1; --raise: #e6ece3; --line: #c2cdc1; --ink: #18241f; --soft: #51635a; --win: #1f6fb5; --loss: #c4472a; --act: #234a3c; --on-act: #f3f6f1; --good: #17598f; --bad: #a33619; --field: #fbfcfa; color-scheme: light; }
 * { box-sizing: border-box; }

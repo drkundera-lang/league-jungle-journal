@@ -1,9 +1,9 @@
-import { VERSION, PLAYER, ERROR_TYPES } from './js/config.js';
-import { state, demo, load, saveMatches, saveSettings, onStorageError, normalize, newId, hasNotes, NOTE_FIELDS, exportData, importData } from './js/store.js';
-import { syncProfile, syncRecent, syncOlder } from './js/api.js';
-import * as S from './js/stats.js';
-import { esc, day, hour, route, trend, lpChart, hideTip } from './js/charts.js';
-import { demoData } from './js/demo.js';
+import { VERSION, PLAYER, ERROR_TYPES } from './config.js';
+import { state, demo, load, saveMatches, saveSettings, onStorageError, normalize, newId, hasNotes, NOTE_FIELDS, exportData, importData } from './store.js';
+import { syncProfile, syncRecent, syncOlder } from './api.js';
+import * as S from './stats.js';
+import { esc, day, hour, route, trend, lpChart, hideTip } from './charts.js';
+import { demoData } from './demo.js';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const main = $('#main'), sheet = $('#sheet'), M = S.METRICS;
